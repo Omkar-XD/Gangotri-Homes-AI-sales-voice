@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 26,
+  "records": [
+    {
+      "field": "brand_name",
+      "value": "Gangotree Homes",
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Brand used across the site"
+      }
+    },
+    {
+      "field": "former_name",
+      "value": "Gangotree Greenbuild",
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "FAQ: earlier name of same company and team"
+      }
+    },
+    {
+      "field": "legal_entity",
+      "value": null,
+      "provenance": {
+        "source_id": "tofler",
+        "source_url": "https://www.tofler.in/gangotree-homes-developers-private-limited/company/U41002PN2023PTC224591",
+        "source_title": "Tofler: Gangotree Homes Developers Pvt Ltd",
+        "source_type": "data_aggregator",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "\"Gangotree Homes Developers Private Limited\" (CIN U41002PN2023PTC224591) appears in a search result; its relationship to the brand is unconfirmed. Project RERA promoters may differ."
+      }
+    },
+    {
+      "field": "established_year",
+      "value": 2000,
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "CONFLICTING",
+        "confidence": "low",
+        "supporting_text": "Website says since 2000; NoBroker says 1997"
+      }
+    },
+    {
+      "field": "people",
+      "value": [
+        {
+          "name": "Ganesh Jadhav",
+          "role": "Co-founder (award article); partner in Gangotree Greenbuild (aggregator)"
+        },
+        {
+          "name": "Makarand Kelkar",
+          "role": "Co-founder (LinkedIn result title)"
+        },
+        {
+          "name": "Rajendra Awate",
+          "role": "Partner in Gangotree Greenbuild (aggregator)"
+        }
+      ],
+      "provenance": {
+        "source_id": "award",
+        "source_url": "https://themachinemaker.com/news/gangotree-homes-wins-igbc-green-champion-award-for-sustainable-housing/",
+        "source_title": "IGBC Green Champion Award article",
+        "source_type": "news_or_trade_media",
+        "extracted_at": "2026-12-28",
+        "published_at": "2026-11-30",
+        "snapshot_date": "2026-11-30",
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "Assembled from award article, LinkedIn title and AurumPropTech; see source_registry award, linkedin, aurum. Agent must not volunteer names."
+      }
+    },
+    {
+      "field": "introduction",
+      "value": "Pune developer of residential, commercial, countryside and redevelopment projects",
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Home page"
+      }
+    },
+    {
+      "field": "brand_positioning",
+      "value": "Hi5 philosophy: Spirit, Science, Sensation, Symbol, Self",
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Home FAQ"
+      }
+    },
+    {
+      "field": "vision",
+      "value": null,
+      "provenance": {
+        "source_id": "about",
+        "source_url": "http://gangotreehomes.com/about.html",
+        "source_title": "Our Story",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "About page could not be read in full"
+      }
+    },
+    {
+      "field": "mission",
+      "value": null,
+      "provenance": {
+        "source_id": "about",
+        "source_url": "http://gangotreehomes.com/about.html",
+        "source_title": "Our Story",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "About page could not be read in full"
+      }
+    },
+    {
+      "field": "areas_of_operation",
+      "value": [
+        "Kothrud",
+        "Karvenagar",
+        "Erandwane",
+        "Navi Peth",
+        "Sahakar Nagar",
+        "Parvati",
+        "FC Road",
+        "Pirangut",
+        "Casuarina/Bhor"
+      ],
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Home FAQ"
+      }
+    },
+    {
+      "field": "office_address",
+      "value": "802-804, Siddharth Towers-1, Kothrud, Pune 411038",
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "CONFLICTING",
+        "confidence": "low",
+        "supporting_text": "Some project pages say 801-804, Sangam Press Road"
+      }
+    },
+    {
+      "field": "phone",
+      "value": "020-29994312",
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Footer"
+      }
+    },
+    {
+      "field": "emails",
+      "value": {
+        "sales": "sales@gangotreehomes.com",
+        "general": "info@gangotreehomes.com",
+        "channel_partners": "partners@gangotreehomes.com",
+        "careers": "careers@gangotreehomes.com"
+      },
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Footer, project, partner and career pages"
+      }
+    },
+    {
+      "field": "website",
+      "value": "https://gangotreehomes.com/",
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Official site"
+      }
+    },
+    {
+      "field": "social_links",
+      "value": {
+        "youtube": "Countryside Stories videos linked from home; channel URL not captured"
+      },
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "Only video links seen"
+      }
+    },
+    {
+      "field": "claim_families_homed",
+      "value": "800+",
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Marketing claim, not audited"
+      }
+    },
+    {
+      "field": "claim_area_delivered",
+      "value": "about 2.4 million sq.ft",
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Marketing claim"
+      }
+    },
+    {
+      "field": "claim_upcoming",
+      "value": "7+ upcoming, unnamed",
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Marketing claim; agent must not name any"
+      }
+    },
+    {
+      "field": "memberships",
+      "value": [
+        "CREDAI Maharashtra",
+        "MBVA"
+      ],
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Self-declared"
+      }
+    },
+    {
+      "field": "certifications",
+      "value": [
+        "Suhrud: IGBC Green Home Platinum"
+      ],
+      "provenance": {
+        "source_id": "sustain",
+        "source_url": "https://gangotreehomes.com/sustainability.html",
+        "source_title": "Sustainability",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Developer claim; certificate not inspected"
+      }
+    },
+    {
+      "field": "awards",
+      "value": [
+        "IGBC Green Champion Award 2026: Developer Leading the Green Homes Movement in India"
+      ],
+      "provenance": {
+        "source_id": "award",
+        "source_url": "https://themachinemaker.com/news/gangotree-homes-wins-igbc-green-champion-award-for-sustainable-housing/",
+        "source_title": "IGBC Green Champion Award article",
+        "source_type": "news_or_trade_media",
+        "extracted_at": "2026-12-28",
+        "published_at": "2026-11-30",
+        "snapshot_date": "2026-11-30",
+        "verification_status": "VERIFIED_EXTERNAL",
+        "confidence": "medium",
+        "supporting_text": "Trade media, 30 Nov 2026"
+      }
+    },
+    {
+      "field": "project_awards",
+      "value": [
+        "Laxmi Krupa: Times Business 2024, Best Eco-Friendly Sustainable Project"
+      ],
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Developer claim"
+      }
+    },
+    {
+      "field": "testimonials",
+      "value": null,
+      "provenance": {
+        "source_id": "home",
+        "source_url": "https://gangotreehomes.com/",
+        "source_title": "Gangotree Homes home page",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-27",
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "None captured; do not quote any"
+      }
+    },
+    {
+      "field": "csr",
+      "value": [
+        "Devrai sacred-grove revival at Casuarina",
+        "Tree plantation",
+        "Health camps",
+        "School support"
+      ],
+      "provenance": {
+        "source_id": "csr",
+        "source_url": "https://gangotreehomes.com/connect-csr.html",
+        "source_title": "CSR Activity",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "CSR page"
+      }
+    },
+    {
+      "field": "channel_partner_programme",
+      "value": "MahaRERA-registered brokers/firms; no registration fee; project-wise brokerage",
+      "provenance": {
+        "source_id": "partners",
+        "source_url": "https://gangotreehomes.com/connect-channel-partners.html",
+        "source_title": "Channel Partners",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Route broker calls to partners@"
+      }
+    },
+    {
+      "field": "redevelopment_offer",
+      "value": {
+        "timeline": "usually 24-36 months from final approvals",
+        "steps": [
+          "Understanding society",
+          "Feasibility and proposal",
+          "Documentation and approvals",
+          "Agreement and vacating",
+          "Construction",
+          "Handover"
+        ],
+        "member_benefits_claimed": [
+          "No construction cost to members",
+          "Typically more carpet area",
+          "Rent and shifting allowance as per agreement"
+        ],
+        "named_projects": null
+      },
+      "provenance": {
+        "source_id": "redev",
+        "source_url": "https://gangotreehomes.com/redevelopment.html",
+        "source_title": "Redevelopment",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Redevelopment page; commitments only through written agreement"
+      }
+    }
+  ]
+}

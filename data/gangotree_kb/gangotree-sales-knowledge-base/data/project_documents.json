@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 4,
+  "records": [
+    {
+      "doc_id": "DOC-GH-CAS-VILLAMENTS",
+      "project_id": "GH-CAS-VILLAMENTS",
+      "type": "brochure",
+      "filename": "casuarina-villaments.pdf",
+      "url": "https://gangotreehomes.com/brochures/casuarina-villaments.pdf",
+      "retrieved": false,
+      "retrieval_error": "client_error on fetch; open in a browser",
+      "provenance": {
+        "source_id": "p_villaments",
+        "source_url": "https://gangotreehomes.com/casuarina-villaments.html",
+        "source_title": "Casuarina villaments",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Brochure link shown on page; file contents not read"
+      }
+    },
+    {
+      "doc_id": "DOC-GH-CAS-PREMIUM",
+      "project_id": "GH-CAS-PREMIUM",
+      "type": "brochure",
+      "filename": "casuarina-premium-villas.pdf",
+      "url": "https://gangotreehomes.com/brochures/casuarina-premium-villas.pdf",
+      "retrieved": false,
+      "retrieval_error": "client_error on fetch; open in a browser",
+      "provenance": {
+        "source_id": "p_premium-villas",
+        "source_url": "https://gangotreehomes.com/casuarina-premium-villas.html",
+        "source_title": "Casuarina premium-villas",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Brochure link shown on page; file contents not read"
+      }
+    },
+    {
+      "doc_id": "DOC-GH-CAS-COUNTRY",
+      "project_id": "GH-CAS-COUNTRY",
+      "type": "brochure",
+      "filename": "casuarina-country-homes.pdf",
+      "url": "https://gangotreehomes.com/brochures/casuarina-country-homes.pdf",
+      "retrieved": false,
+      "retrieval_error": "client_error on fetch; open in a browser",
+      "provenance": {
+        "source_id": "p_country-homes",
+        "source_url": "https://gangotreehomes.com/casuarina-country-homes.html",
+        "source_title": "Casuarina country-homes",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Brochure link shown on page; file contents not read"
+      }
+    },
+    {
+      "doc_id": "DOC-GH-CAS-FOREST",
+      "project_id": "GH-CAS-FOREST",
+      "type": "brochure",
+      "filename": "casuarina-forest-villas.pdf",
+      "url": "https://gangotreehomes.com/brochures/casuarina-forest-villas.pdf",
+      "retrieved": false,
+      "retrieval_error": "client_error on fetch; open in a browser",
+      "provenance": {
+        "source_id": "p_forest-villas",
+        "source_url": "https://gangotreehomes.com/casuarina-forest-villas.html",
+        "source_title": "Casuarina forest-villas",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Brochure link shown on page; file contents not read"
+      }
+    }
+  ]
+}

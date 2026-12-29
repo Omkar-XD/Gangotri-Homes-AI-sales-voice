@@ -1,0 +1,1140 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 34,
+  "warning": "No record here has been checked on MahaRERA. maharera_verified stays false until a person checks it.",
+  "records": [
+    {
+      "project_id": "GH-NAVRAHUL",
+      "rera_numbers": [
+        "PR1260002600558"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": null,
+          "possession_date": "2030-08",
+          "units": 14,
+          "note": "3BHK 1454 / 4BHK 1690 carpet",
+          "provenance": {
+            "source_id": "sy_nav",
+            "source_url": "https://www.squareyards.com/gangotree-nav-rahul-prabhat-road-pune-npd-347943",
+            "source_title": "Square Yards: Nav Rahul",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": "2026-12-21",
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "3BHK 1454 / 4BHK 1690 carpet"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "p_nav",
+        "source_url": "http://www.gangotreehomes.com/project-nav-rahul.html",
+        "source_title": "Nav Rahul",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "rera_numbers": [
+        "PR1260002502943"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "rera_numbers": [
+        "P52100052817"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": null,
+          "possession_date": "2027-12",
+          "units": 98,
+          "note": "2BHK 650-800 (one plan 831), 3BHK 1011-1125",
+          "provenance": {
+            "source_id": "nb_dash",
+            "source_url": "https://www.nobroker.in/gangotree-dashabhuja_pune-prjt-8a9f878395a7a3340195a7e3b5c018d9",
+            "source_title": "NoBroker: Dashabhuja",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": null,
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "2BHK 650-800 (one plan 831), 3BHK 1011-1125"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "rera_numbers": [
+        "P52100055780"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": "2027-12-31",
+          "possession_date": "2028-04",
+          "units": 126,
+          "note": "Two registrations: A P52100055780, B P52100055934; carpet 711-1326",
+          "provenance": {
+            "source_id": "sy_prem",
+            "source_url": "https://www.squareyards.com/pune-residential-property/premanand-chs/34303/project",
+            "source_title": "Square Yards: Premanand CHS",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": null,
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "Two registrations: A P52100055780, B P52100055934; carpet 711-1326"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "rera_numbers": [
+        "P52100046043"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": null,
+          "possession_date": null,
+          "units": 47,
+          "note": "Portal says Ready to Move; 2 and 3 BHK 773-1264",
+          "provenance": {
+            "source_id": "sy_praj",
+            "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-prajakta/282498/project",
+            "source_title": "Square Yards: Prajakta",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": "2026-11-07",
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "Portal says Ready to Move; 2 and 3 BHK 773-1264"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "rera_numbers": [
+        "P52100053735"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": "2026-12-31",
+          "possession_date": "2026-12",
+          "units": 16,
+          "note": "Portal: under construction; 503-827 sq.ft",
+          "provenance": {
+            "source_id": "sy_mp",
+            "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-manisha-park/155870/project",
+            "source_title": "Square Yards: Manisha Park",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": null,
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "Portal: under construction; 503-827 sq.ft"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": null,
+          "possession_date": "2026-12-30",
+          "units": null,
+          "note": "Carpet 505-1406 across 1/2/3 BHK",
+          "provenance": {
+            "source_id": "ho_push",
+            "source_url": "https://houssed.com/pune/gangotree-homes/gangotree-pushpalata-130642",
+            "source_title": "Houssed: Pushpalata",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": null,
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "Carpet 505-1406 across 1/2/3 BHK"
+          }
+        },
+        {
+          "completion_date": null,
+          "possession_date": null,
+          "units": 24,
+          "note": "661/1027/1267 sq.ft; under construction",
+          "provenance": {
+            "source_id": "sy_push",
+            "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-pushpalata/238095/project",
+            "source_title": "Square Yards: Pushpalata",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": "2026-10-03",
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "661/1027/1267 sq.ft; under construction"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "rera_numbers": [
+        "PR1260002500335"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": "2028-10-31",
+          "possession_date": "2028-10",
+          "units": 9,
+          "note": "768/864/1254 carpet",
+          "provenance": {
+            "source_id": "sy_vid",
+            "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-vidurkrupa/340035/project",
+            "source_title": "Square Yards: Vidurkrupa",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": "2026-11-21",
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "768/864/1254 carpet"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "rera_numbers": [
+        "P52100045252"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": null,
+          "possession_date": null,
+          "units": 35,
+          "note": "Portal says Ready to Move and also mid-construction; 647/695 (2BHK), 1069/1170 (3BHK), 216/500 (office)",
+          "provenance": {
+            "source_id": "sy_lk",
+            "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-laxmi-krupa/245019/project",
+            "source_title": "Square Yards: Laxmi Krupa",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": "2026-10-03",
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "Portal says Ready to Move and also mid-construction; 647/695 (2BHK), 1069/1170 (3BHK), 216/500 (office)"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-GANESHDEEP",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": null,
+          "possession_date": "2028-04",
+          "units": 18,
+          "note": "Portal shows 2/3 BHK flats plus offices; RERA P52100076727",
+          "provenance": {
+            "source_id": "sy_gan",
+            "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-ganeshdeep/312417/project",
+            "source_title": "Square Yards: Ganeshdeep",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": "2026-10-03",
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "Portal shows 2/3 BHK flats plus offices; RERA P52100076727"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "p_ganeshdeep",
+        "source_url": "https://gangotreehomes.com/project-ganeshdeep.html",
+        "source_title": "Project page: ganeshdeep",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA-COM",
+      "rera_numbers": [
+        "P52100045252"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "p_laxmi-krupa-commercial",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa-commercial.html",
+        "source_title": "Project page: laxmi-krupa-commercial",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-25",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-SUHRUD",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": "2022-12-30",
+          "possession_date": null,
+          "units": null,
+          "note": "Marked completed; promoter Gangotree Greenbuild",
+          "provenance": {
+            "source_id": "aurum",
+            "source_url": "https://www.aurumproptech.in/pulse/rera/maharashtra/pune/suhrud-P52100013402",
+            "source_title": "AurumPropTech: Suhrud RERA",
+            "source_type": "data_aggregator",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": null,
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "Marked completed; promoter Gangotree Greenbuild"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-SIDDHARTH",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-DHANVANTARI",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-PRIYADARSHAN",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-PRABHAKARSMRUTI",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-SALEEL",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-POOJANIWAS",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-CHANDRAHAS",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-KSHITIJ23",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-SHUBHANGAN",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-SUBHAMKAROTI",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-SHUBHANKAR",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "REQUIRES_INTERNAL_CONFIRMATION",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "rera_numbers": [
+        "P52100010452",
+        "P52100080636"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "p_villaments",
+        "source_url": "https://gangotreehomes.com/casuarina-villaments.html",
+        "source_title": "Casuarina villaments",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "rera_numbers": [
+        "P52100010452",
+        "P52100080636"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "p_premium-villas",
+        "source_url": "https://gangotreehomes.com/casuarina-premium-villas.html",
+        "source_title": "Casuarina premium-villas",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "rera_numbers": [
+        "P52100010452",
+        "P52100080636"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "p_country-homes",
+        "source_url": "https://gangotreehomes.com/casuarina-country-homes.html",
+        "source_title": "Casuarina country-homes",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "rera_numbers": [
+        "P52100010452",
+        "P52100080636"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "p_forest-villas",
+        "source_url": "https://gangotreehomes.com/casuarina-forest-villas.html",
+        "source_title": "Casuarina forest-villas",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-BOUGAINVILLA",
+      "rera_numbers": [
+        "P52100011902"
+      ],
+      "rera_number_published_by_developer": true,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "p_bougainvilla",
+        "source_url": "https://gangotreehomes.com/project-bougainvilla.html",
+        "source_title": "Project page: bougainvilla",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-EXT-PRANALI",
+      "rera_numbers": [
+        "P52100080449"
+      ],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": "2028-12-31",
+          "possession_date": "2028-12",
+          "units": 37,
+          "note": "831/1127/1330 carpet",
+          "provenance": {
+            "source_id": "sy_pran",
+            "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-pranali/339451/project",
+            "source_title": "Square Yards: Pranali",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": null,
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "831/1127/1330 carpet"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "sy_pran",
+        "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-pranali/339451/project",
+        "source_title": "Square Yards: Pranali",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-EXT-TULIP",
+      "rera_numbers": [
+        "P52100077644"
+      ],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [
+        {
+          "completion_date": "2027-12-31",
+          "possession_date": "2028-04",
+          "units": null,
+          "note": "1227 carpet; page gives 3 different possession dates and 6 vs 12 units",
+          "provenance": {
+            "source_id": "sy_tul",
+            "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-tulip/324063/project",
+            "source_title": "Square Yards: Tulip",
+            "source_type": "property_portal",
+            "extracted_at": "2026-12-28",
+            "published_at": null,
+            "snapshot_date": null,
+            "verification_status": "UNVERIFIED",
+            "confidence": "low",
+            "supporting_text": "1227 carpet; page gives 3 different possession dates and 6 vs 12 units"
+          }
+        }
+      ],
+      "provenance": {
+        "source_id": "sy_tul",
+        "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-tulip/324063/project",
+        "source_title": "Square Yards: Tulip",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "RERA number as shown on source"
+      }
+    },
+    {
+      "project_id": "GH-EXT-SANGEETDHARA",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "sy_list",
+        "source_url": "https://www.squareyards.com/projects-by-gangotree-homes-in-pune",
+        "source_title": "Square Yards: developer list",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-EXT-SHAKUNTALA",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "sy_list",
+        "source_url": "https://www.squareyards.com/projects-by-gangotree-homes-in-pune",
+        "source_title": "Square Yards: developer list",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-EXT-AABHA",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "sy_list",
+        "source_url": "https://www.squareyards.com/projects-by-gangotree-homes-in-pune",
+        "source_title": "Square Yards: developer list",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    },
+    {
+      "project_id": "GH-EXT-KSHITIJ15",
+      "rera_numbers": [],
+      "rera_number_published_by_developer": false,
+      "maharera_verified": false,
+      "official_rera_project_name": null,
+      "registration_status": null,
+      "registered_promoter": null,
+      "registered_address": null,
+      "registered_completion_date": null,
+      "published_approvals": [],
+      "third_party_reported": [],
+      "provenance": {
+        "source_id": "sy_list",
+        "source_url": "https://www.squareyards.com/projects-by-gangotree-homes-in-pune",
+        "source_title": "Square Yards: developer list",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "No RERA number captured"
+      }
+    }
+  ]
+}

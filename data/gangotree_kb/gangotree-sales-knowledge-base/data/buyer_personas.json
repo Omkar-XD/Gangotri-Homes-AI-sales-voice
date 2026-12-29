@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 8,
+  "type": "hypotheses",
+  "records": [
+    {
+      "persona_id": "PB1",
+      "label": "First-time buyer",
+      "likely_configurations": [
+        "1 RK",
+        "1 BHK",
+        "2 BHK"
+      ],
+      "key_factors": [
+        "total cost",
+        "loan",
+        "possession date"
+      ],
+      "candidate_project_ids": [
+        "GH-MANISHAPARK",
+        "GH-PUSHPALATA"
+      ],
+      "basis": "AI-generated hypothesis; no Gangotree customer data"
+    },
+    {
+      "persona_id": "PB2",
+      "label": "Family upgrading in Kothrud/Karvenagar",
+      "likely_configurations": [
+        "2 BHK",
+        "3 BHK"
+      ],
+      "key_factors": [
+        "carpet area",
+        "schools",
+        "parking",
+        "move timing"
+      ],
+      "candidate_project_ids": [
+        "GH-DASHABHUJA",
+        "GH-VIDURKRUPA",
+        "GH-LAXMIKRUPA",
+        "GH-PRAJAKTA",
+        "GH-PUSHPALATA"
+      ],
+      "basis": "AI-generated hypothesis; no Gangotree customer data"
+    },
+    {
+      "persona_id": "PB3",
+      "label": "Central Pune premium / larger-home buyer",
+      "likely_configurations": [
+        "3 BHK",
+        "4 BHK"
+      ],
+      "key_factors": [
+        "address prestige",
+        "privacy",
+        "carpet area"
+      ],
+      "candidate_project_ids": [
+        "GH-NAVRAHUL",
+        "GH-PREET",
+        "GH-PREMANAND"
+      ],
+      "basis": "AI-generated hypothesis; no Gangotree customer data"
+    },
+    {
+      "persona_id": "PB4",
+      "label": "Investor",
+      "likely_configurations": [
+        "1 BHK",
+        "2 BHK"
+      ],
+      "key_factors": [
+        "rental demand",
+        "price",
+        "RERA date"
+      ],
+      "candidate_project_ids": [
+        "GH-MANISHAPARK",
+        "GH-PREET"
+      ],
+      "basis": "AI-generated hypothesis; no Gangotree customer data"
+    },
+    {
+      "persona_id": "PB5",
+      "label": "Business owner",
+      "likely_configurations": [
+        "Office",
+        "Retail"
+      ],
+      "key_factors": [
+        "frontage",
+        "size",
+        "floor",
+        "parking"
+      ],
+      "candidate_project_ids": [
+        "GH-LAXMIKRUPA-COM",
+        "GH-GANESHDEEP"
+      ],
+      "basis": "AI-generated hypothesis; no Gangotree customer data"
+    },
+    {
+      "persona_id": "PB6",
+      "label": "Second-home / countryside buyer",
+      "likely_configurations": [
+        "1 BHK villa",
+        "2 BHK",
+        "3 BHK villa"
+      ],
+      "key_factors": [
+        "access",
+        "maintenance",
+        "furnishing",
+        "ownership title"
+      ],
+      "candidate_project_ids": [
+        "GH-CAS-VILLAMENTS",
+        "GH-CAS-PREMIUM",
+        "GH-CAS-COUNTRY",
+        "GH-CAS-FOREST",
+        "GH-BOUGAINVILLA"
+      ],
+      "basis": "AI-generated hypothesis; no Gangotree customer data"
+    },
+    {
+      "persona_id": "PB7",
+      "label": "Housing society considering redevelopment",
+      "likely_configurations": [],
+      "key_factors": [
+        "carpet area gain",
+        "corpus",
+        "rent",
+        "timeline",
+        "trust"
+      ],
+      "candidate_project_ids": [],
+      "basis": "AI-generated hypothesis; no Gangotree customer data"
+    },
+    {
+      "persona_id": "PB8",
+      "label": "NRI (only if the caller says so)",
+      "likely_configurations": [
+        "2 BHK",
+        "3 BHK"
+      ],
+      "key_factors": [
+        "remote process",
+        "documentation",
+        "power of attorney"
+      ],
+      "candidate_project_ids": [],
+      "basis": "AI-generated hypothesis; no Gangotree customer data"
+    }
+  ]
+}

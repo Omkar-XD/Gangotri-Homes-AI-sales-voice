@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "max_score": 100,
+  "dimensions": [
+    {
+      "id": "budget_fit",
+      "max": 20,
+      "rules": {
+        "within confirmed price": 20,
+        "within 10% below": 10,
+        "unknown budget or no confirmed price": 0,
+        "far below": 0
+      }
+    },
+    {
+      "id": "location_project_fit",
+      "max": 15,
+      "rules": {
+        "names a current project": 15,
+        "locality has a recommendable project": 12,
+        "adjacent locality acceptable": 6,
+        "no fit": 0
+      }
+    },
+    {
+      "id": "configuration_fit",
+      "max": 10,
+      "rules": {
+        "exact": 10,
+        "acceptable alternative": 5,
+        "none": 0
+      }
+    },
+    {
+      "id": "timeline",
+      "max": 20,
+      "rules": {
+        "0-3m": 20,
+        "3-6m": 14,
+        "6-12m": 8,
+        "12m+": 3,
+        "exploring/unknown": 0
+      }
+    },
+    {
+      "id": "purpose",
+      "max": 5,
+      "rules": {
+        "stated": 5,
+        "unknown": 0
+      }
+    },
+    {
+      "id": "decision_readiness",
+      "max": 10,
+      "rules": {
+        "all decision makers involved": 10,
+        "primary decider": 7,
+        "must consult": 4,
+        "unknown": 0
+      }
+    },
+    {
+      "id": "visit_interest",
+      "max": 15,
+      "rules": {
+        "slot requested": 15,
+        "wants to visit, no date": 9,
+        "maybe later": 3,
+        "none": 0
+      }
+    },
+    {
+      "id": "engagement",
+      "max": 5,
+      "rules": {
+        "asks specific questions or agrees to follow-up": 5,
+        "passive": 2,
+        "none": 0
+      }
+    }
+  ],
+  "bands": {
+    "hot": [
+      65,
+      100
+    ],
+    "warm": [
+      40,
+      64
+    ],
+    "cold": [
+      0,
+      39
+    ]
+  },
+  "overrides": [
+    "visit slot requested AND timeline 0-3m => sales review regardless of score",
+    "asks to book or negotiate => immediate handoff",
+    "possession need contradicts every project => review, do not auto-drop",
+    "opt-out => stop follow-up"
+  ],
+  "reasons_required": true,
+  "unknown_is_zero_but_listed_as_missing": true,
+  "assessment_types": [
+    "customer_stated",
+    "ai_assessed",
+    "missing",
+    "salesperson_confirmed"
+  ],
+  "excluded_signals": [
+    "politeness",
+    "call duration",
+    "accent or language",
+    "name, religion, community"
+  ],
+  "note": "Priority heuristic only, not a conversion probability. Until official prices are loaded budget_fit is 0 for everyone, so the real ceiling is 80."
+}

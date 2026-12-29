@@ -1,6 +1,12 @@
 node_modules/
 .env
+.env.local
+.env.*.local
 logs/
 *.log
+.next/
+out/
+coverage/
+tmp/
 CLAUDE.md
 Context.md

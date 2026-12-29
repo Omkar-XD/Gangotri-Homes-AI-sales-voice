@@ -1,0 +1,3218 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 169,
+  "records": [
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Rooftop terrace garden",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Rooftop terrace garden"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Jogging track",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Jogging track"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Gym deck",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gym deck"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Play area",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Play area"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Pergola",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Pergola"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "uPVC soundproof windows",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: uPVC soundproof windows"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Video door phone",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Video door phone"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Solar water heating",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Solar water heating"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Fire-fighting system",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Fire-fighting system"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Rainwater harvesting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Rainwater harvesting"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Organic waste management",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Organic waste management"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Lift with backup",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Lift with backup"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "amenity": "Gated community",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated community"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Top-terrace garden",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Top-terrace garden"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Yoga zone",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Yoga zone"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Amphitheatre",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Amphitheatre"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Gym",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gym"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Indoor games room",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Indoor games room"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Gated community with intercom",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated community with intercom"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Lifts",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Lifts"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Rainwater harvesting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Rainwater harvesting"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Vermi-composting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Vermi-composting"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "24x7 CCTV",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 CCTV"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Society office",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Society office"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Borewell and water tanks",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Borewell and water tanks"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "Fire-fighting system",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Fire-fighting system"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "amenity": "24x7 security",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 security"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "amenity": "Kids play area",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Kids play area"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "amenity": "Gated community",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated community"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "amenity": "24x7 backup electricity",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 backup electricity"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "amenity": "Lifts",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Lifts"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "amenity": "Rainwater harvesting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Rainwater harvesting"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "amenity": "Sewage treatment plant",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Sewage treatment plant"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "amenity": "24x7 CCTV",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 CCTV"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "amenity": "Covered parking",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Covered parking"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "amenity": "On-site maintenance",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: On-site maintenance"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "amenity": "Fire-fighting system",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Fire-fighting system"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Top terrace garden",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Top terrace garden"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Open gym",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Open gym"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Yoga deck",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Yoga deck"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Sit-out area",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Sit-out area"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Lift",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Lift"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Society office",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Society office"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Water tanks and borewell",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Water tanks and borewell"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "CCTV at lobby and gate",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: CCTV at lobby and gate"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Solar water heating",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Solar water heating"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Rainwater harvesting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Rainwater harvesting"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Fire-fighting system",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Fire-fighting system"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Vermi-compost pits",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Vermi-compost pits"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "amenity": "Security cabin",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Security cabin"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "Kids play area",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Kids play area"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "Yoga zone",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Yoga zone"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "Gated community with intercom",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated community with intercom"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "Lifts",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Lifts"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "24x7 water supply",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 water supply"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "Rainwater harvesting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Rainwater harvesting"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "Solid waste management",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Solid waste management"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "24x7 CCTV",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 CCTV"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "Closed parking",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Closed parking"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "Sewage treatment plant",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Sewage treatment plant"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "Fire-fighting system",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Fire-fighting system"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "amenity": "24x7 security",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 security"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "amenity": "Kids play area",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Kids play area"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "amenity": "Gated community with intercom",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated community with intercom"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "amenity": "Lifts",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Lifts"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "amenity": "24x7 water supply",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 water supply"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "amenity": "Rainwater harvesting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Rainwater harvesting"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "amenity": "24x7 CCTV",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 CCTV"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "amenity": "Covered parking",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Covered parking"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "amenity": "Solid waste management",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Solid waste management"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "amenity": "Fire-fighting system",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Fire-fighting system"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "amenity": "24x7 security",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 security"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Swimming pool",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Swimming pool"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Jogging track",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Jogging track"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Gym",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gym"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Lawn",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Lawn"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Kids play area",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Kids play area"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Senior citizen zone",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Senior citizen zone"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Landscaped garden",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Landscaped garden"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Gated community with intercom",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated community with intercom"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Lifts",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Lifts"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Rainwater harvesting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Rainwater harvesting"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "24x7 CCTV",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 CCTV"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "Fire-fighting system",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Fire-fighting system"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "amenity": "24x7 security",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 security"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "Landscaped garden",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Landscaped garden"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "Solar water heating",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Solar water heating"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "EV charging provision",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: EV charging provision"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "Organic waste management",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Organic waste management"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "Rainwater harvesting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Rainwater harvesting"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "Gated community with intercom",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated community with intercom"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "Lifts",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Lifts"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "24x7 CCTV",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 CCTV"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "Basement parking",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Basement parking"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "Borewell and water tanks",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Borewell and water tanks"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "Fire-fighting system",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Fire-fighting system"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "amenity": "24x7 security",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 security"
+      }
+    },
+    {
+      "project_id": "GH-GANESHDEEP",
+      "amenity": "Fire-fighting system",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_ganeshdeep",
+        "source_url": "https://gangotreehomes.com/project-ganeshdeep.html",
+        "source_title": "Project page: ganeshdeep",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Fire-fighting system"
+      }
+    },
+    {
+      "project_id": "GH-GANESHDEEP",
+      "amenity": "24x7 CCTV",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_ganeshdeep",
+        "source_url": "https://gangotreehomes.com/project-ganeshdeep.html",
+        "source_title": "Project page: ganeshdeep",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 CCTV"
+      }
+    },
+    {
+      "project_id": "GH-GANESHDEEP",
+      "amenity": "Power backup",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_ganeshdeep",
+        "source_url": "https://gangotreehomes.com/project-ganeshdeep.html",
+        "source_title": "Project page: ganeshdeep",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Power backup"
+      }
+    },
+    {
+      "project_id": "GH-GANESHDEEP",
+      "amenity": "Water tanks",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_ganeshdeep",
+        "source_url": "https://gangotreehomes.com/project-ganeshdeep.html",
+        "source_title": "Project page: ganeshdeep",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Water tanks"
+      }
+    },
+    {
+      "project_id": "GH-GANESHDEEP",
+      "amenity": "Visitor parking",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_ganeshdeep",
+        "source_url": "https://gangotreehomes.com/project-ganeshdeep.html",
+        "source_title": "Project page: ganeshdeep",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Visitor parking"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA-COM",
+      "amenity": "Power backup",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa-commercial",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa-commercial.html",
+        "source_title": "Project page: laxmi-krupa-commercial",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-25",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Power backup"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA-COM",
+      "amenity": "Lifts",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa-commercial",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa-commercial.html",
+        "source_title": "Project page: laxmi-krupa-commercial",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-25",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Lifts"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA-COM",
+      "amenity": "24x7 CCTV",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa-commercial",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa-commercial.html",
+        "source_title": "Project page: laxmi-krupa-commercial",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-25",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 24x7 CCTV"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA-COM",
+      "amenity": "Borewell and water tanks",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa-commercial",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa-commercial.html",
+        "source_title": "Project page: laxmi-krupa-commercial",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-25",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Borewell and water tanks"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA-COM",
+      "amenity": "Fire-fighting system",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa-commercial",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa-commercial.html",
+        "source_title": "Project page: laxmi-krupa-commercial",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-25",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Fire-fighting system"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA-COM",
+      "amenity": "Solar and rainwater harvesting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa-commercial",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa-commercial.html",
+        "source_title": "Project page: laxmi-krupa-commercial",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-25",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Solar and rainwater harvesting"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA-COM",
+      "amenity": "Basement parking",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa-commercial",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa-commercial.html",
+        "source_title": "Project page: laxmi-krupa-commercial",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-25",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Basement parking"
+      }
+    },
+    {
+      "project_id": "GH-SUHRUD",
+      "amenity": "Green roof terrace",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "sustain",
+        "source_url": "https://gangotreehomes.com/sustainability.html",
+        "source_title": "Sustainability",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Green roof terrace"
+      }
+    },
+    {
+      "project_id": "GH-SUHRUD",
+      "amenity": "EV-ready parking",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "sustain",
+        "source_url": "https://gangotreehomes.com/sustainability.html",
+        "source_title": "Sustainability",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: EV-ready parking"
+      }
+    },
+    {
+      "project_id": "GH-SUHRUD",
+      "amenity": "Universal accessibility",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "sustain",
+        "source_url": "https://gangotreehomes.com/sustainability.html",
+        "source_title": "Sustainability",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Universal accessibility"
+      }
+    },
+    {
+      "project_id": "GH-SUHRUD",
+      "amenity": "Rainwater harvesting",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "sustain",
+        "source_url": "https://gangotreehomes.com/sustainability.html",
+        "source_title": "Sustainability",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Rainwater harvesting"
+      }
+    },
+    {
+      "project_id": "GH-SIDDHARTH",
+      "amenity": "Kids play areas",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Kids play areas"
+      }
+    },
+    {
+      "project_id": "GH-SIDDHARTH",
+      "amenity": "Sand pits",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Sand pits"
+      }
+    },
+    {
+      "project_id": "GH-SIDDHARTH",
+      "amenity": "Full power backup",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Full power backup"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "National Integration Park",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: National Integration Park"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Outdoor sports area",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Outdoor sports area"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Dining pavilion",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Dining pavilion"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Club house",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Club house"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Indoor games",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Indoor games"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Conference hall",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Conference hall"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Swimming pool",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Swimming pool"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Aqua zone and chalet",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Aqua zone and chalet"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Forest cabins",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Forest cabins"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Party lawn",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Party lawn"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Parking",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Parking"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "amenity": "Gated access",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated access"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "National Integration Park",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: National Integration Park"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Outdoor sports area",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Outdoor sports area"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Dining pavilion",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Dining pavilion"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Club house",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Club house"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Indoor games",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Indoor games"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Conference hall",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Conference hall"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Swimming pool",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Swimming pool"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Aqua zone and chalet",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Aqua zone and chalet"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Forest cabins",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Forest cabins"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Party lawn",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Party lawn"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Parking",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Parking"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "amenity": "Gated access",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated access"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "National Integration Park",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: National Integration Park"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Outdoor sports area",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Outdoor sports area"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Dining pavilion",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Dining pavilion"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Club house",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Club house"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Indoor games",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Indoor games"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Conference hall",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Conference hall"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Swimming pool",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Swimming pool"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Aqua zone and chalet",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Aqua zone and chalet"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Forest cabins",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Forest cabins"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Party lawn",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Party lawn"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Parking",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Parking"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "amenity": "Gated access",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated access"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "National Integration Park",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: National Integration Park"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Outdoor sports area",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Outdoor sports area"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Dining pavilion",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Dining pavilion"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Club house",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Club house"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Indoor games",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Indoor games"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Conference hall",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Conference hall"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Swimming pool",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Swimming pool"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Aqua zone and chalet",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Aqua zone and chalet"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Forest cabins",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Forest cabins"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Party lawn",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Party lawn"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Parking",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Parking"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "amenity": "Gated access",
+      "description": null,
+      "placement": "inside_project (shared Casuarina campus)",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "countryside",
+        "source_url": "https://gangotreehomes.com/countryside.html",
+        "source_title": "Countryside Residences",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated access"
+      }
+    },
+    {
+      "project_id": "GH-BOUGAINVILLA",
+      "amenity": "Gated community",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_bougainvilla",
+        "source_url": "https://gangotreehomes.com/project-bougainvilla.html",
+        "source_title": "Project page: bougainvilla",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Gated community"
+      }
+    },
+    {
+      "project_id": "GH-BOUGAINVILLA",
+      "amenity": "Professionally managed",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_bougainvilla",
+        "source_url": "https://gangotreehomes.com/project-bougainvilla.html",
+        "source_title": "Project page: bougainvilla",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: Professionally managed"
+      }
+    },
+    {
+      "project_id": "GH-BOUGAINVILLA",
+      "amenity": "One car park per villa",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_bougainvilla",
+        "source_url": "https://gangotreehomes.com/project-bougainvilla.html",
+        "source_title": "Project page: bougainvilla",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: One car park per villa"
+      }
+    },
+    {
+      "project_id": "GH-BOUGAINVILLA",
+      "amenity": "500 sq.ft lawn",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_bougainvilla",
+        "source_url": "https://gangotreehomes.com/project-bougainvilla.html",
+        "source_title": "Project page: bougainvilla",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 500 sq.ft lawn"
+      }
+    },
+    {
+      "project_id": "GH-BOUGAINVILLA",
+      "amenity": "25 plants with drip irrigation",
+      "description": null,
+      "placement": "inside_project",
+      "claim_basis": "developer marketing content; delivery not independently verified",
+      "provenance": {
+        "source_id": "p_bougainvilla",
+        "source_url": "https://gangotreehomes.com/project-bougainvilla.html",
+        "source_title": "Project page: bougainvilla",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Published amenity: 25 plants with drip irrigation"
+      }
+    }
+  ]
+}

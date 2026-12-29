@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 20,
+  "owner_note": "Roles are suggested; Gangotree org chart is unknown",
+  "records": [
+    {
+      "id": "M01",
+      "priority": "CRITICAL",
+      "missing": "Official price list and cost sheet per unit type, with validity",
+      "why": "No price can be spoken",
+      "owner_role": "Sales head",
+      "update_frequency": "Weekly and on change"
+    },
+    {
+      "id": "M02",
+      "priority": "CRITICAL",
+      "missing": "Live inventory per unit",
+      "why": "Cannot claim anything is available",
+      "owner_role": "CRM / sales ops",
+      "update_frequency": "Real time"
+    },
+    {
+      "id": "M03",
+      "priority": "CRITICAL",
+      "missing": "MahaRERA certificate per project; registered and extended completion dates",
+      "why": "Dates conflict or are due now",
+      "owner_role": "Legal / compliance",
+      "update_frequency": "Monthly and on change"
+    },
+    {
+      "id": "M04",
+      "priority": "CRITICAL",
+      "missing": "Possession commitment wording approved for callers",
+      "why": "Contractual exposure",
+      "owner_role": "Legal + projects",
+      "update_frequency": "On change"
+    },
+    {
+      "id": "M05",
+      "priority": "CRITICAL",
+      "missing": "Status of Manisha Park and Pushpalata (dates around 30-31 Dec 2026)",
+      "why": "Agent could state a lapsed date",
+      "owner_role": "Projects head",
+      "update_frequency": "Immediately"
+    },
+    {
+      "id": "M06",
+      "priority": "CRITICAL",
+      "missing": "Ganeshdeep: commercial, residential or mixed; its RERA number",
+      "why": "Wrong recommendations",
+      "owner_role": "Legal + sales",
+      "update_frequency": "Once"
+    },
+    {
+      "id": "M07",
+      "priority": "CRITICAL",
+      "missing": "Visit slots, hours, salesperson roster per site",
+      "why": "Cannot confirm visits",
+      "owner_role": "Sales ops",
+      "update_frequency": "Daily"
+    },
+    {
+      "id": "M08",
+      "priority": "CRITICAL",
+      "missing": "Approved booking amount, GST, stamp duty, offers, payment plans",
+      "why": "Money claims",
+      "owner_role": "Finance",
+      "update_frequency": "On change"
+    },
+    {
+      "id": "M09",
+      "priority": "CRITICAL",
+      "missing": "Consent, call recording and AI disclosure wording; data retention policy",
+      "why": "Personal data is collected on calls",
+      "owner_role": "Management + legal",
+      "update_frequency": "Yearly"
+    },
+    {
+      "id": "M10",
+      "priority": "HIGH",
+      "missing": "Carpet areas for Prajakta, Pushpalata, Vidurkrupa, commercial units; Preet 1010 variant",
+      "why": "Size questions",
+      "owner_role": "Architect / sales",
+      "update_frequency": "On revision"
+    },
+    {
+      "id": "M11",
+      "priority": "HIGH",
+      "missing": "Which completed projects still have unsold or resale stock",
+      "why": "Ready-to-move leads",
+      "owner_role": "Sales head",
+      "update_frequency": "Weekly"
+    },
+    {
+      "id": "M12",
+      "priority": "HIGH",
+      "missing": "Status of projects only on portals (Pranali, Tulip, Sangeetdhara, Shakuntala, Aabha, Kshitij 15)",
+      "why": "Possible missing catalogue",
+      "owner_role": "Marketing",
+      "update_frequency": "Once"
+    },
+    {
+      "id": "M13",
+      "priority": "HIGH",
+      "missing": "Brochures and floor plans as files",
+      "why": "Core sales collateral",
+      "owner_role": "Marketing",
+      "update_frequency": "On revision"
+    },
+    {
+      "id": "M14",
+      "priority": "HIGH",
+      "missing": "Handoff numbers, escalation owner, callback SLA",
+      "why": "Handoffs need a destination",
+      "owner_role": "Sales ops",
+      "update_frequency": "Monthly"
+    },
+    {
+      "id": "M15",
+      "priority": "MEDIUM",
+      "missing": "Verified map pins and landmarks for each site",
+      "why": "Visit directions",
+      "owner_role": "Site team",
+      "update_frequency": "Once"
+    },
+    {
+      "id": "M16",
+      "priority": "MEDIUM",
+      "missing": "Loan partner banks per project",
+      "why": "Loan questions",
+      "owner_role": "Finance",
+      "update_frequency": "Quarterly"
+    },
+    {
+      "id": "M17",
+      "priority": "MEDIUM",
+      "missing": "Sales-approved Marathi and Hindi phrasing and project name pronunciations",
+      "why": "Voice quality",
+      "owner_role": "Sales + marketing",
+      "update_frequency": "Once"
+    },
+    {
+      "id": "M18",
+      "priority": "MEDIUM",
+      "missing": "Canonical office address, email, company age",
+      "why": "Consistency",
+      "owner_role": "Marketing",
+      "update_frequency": "Once"
+    },
+    {
+      "id": "M19",
+      "priority": "LOW",
+      "missing": "Testimonials with consent",
+      "why": "Trust",
+      "owner_role": "Customer care",
+      "update_frequency": "Quarterly"
+    },
+    {
+      "id": "M20",
+      "priority": "LOW",
+      "missing": "Construction progress photos",
+      "why": "Follow-ups",
+      "owner_role": "Site team",
+      "update_frequency": "Monthly"
+    }
+  ]
+}

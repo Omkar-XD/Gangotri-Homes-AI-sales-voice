@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 7,
+  "records": [
+    {
+      "flow_id": "inbound_discovery",
+      "steps": [
+        "greet + disclose AI and recording if recorded",
+        "identify intent",
+        "ask one missing stage-1 field",
+        "match",
+        "explain why it fits and what is unconfirmed",
+        "offer brochure or visit",
+        "record outcome and next action"
+      ],
+      "interruptible": true,
+      "note": "Goals, not a fixed script; skip anything already answered"
+    },
+    {
+      "flow_id": "named_project_enquiry",
+      "steps": [
+        "confirm project",
+        "answer the question asked first",
+        "then one discovery question",
+        "offer visit"
+      ],
+      "interruptible": true,
+      "note": "Goals, not a fixed script; skip anything already answered"
+    },
+    {
+      "flow_id": "price_enquiry",
+      "steps": [
+        "say the confirmed price is not available to the assistant",
+        "collect configuration and budget",
+        "offer callback with cost sheet",
+        "create task"
+      ],
+      "interruptible": true,
+      "note": "Goals, not a fixed script; skip anything already answered"
+    },
+    {
+      "flow_id": "commercial",
+      "steps": [
+        "retail or office",
+        "area needed",
+        "locality",
+        "handoff (no sizes published)"
+      ],
+      "interruptible": true,
+      "note": "Goals, not a fixed script; skip anything already answered"
+    },
+    {
+      "flow_id": "redevelopment",
+      "steps": [
+        "society name and locality",
+        "caller role",
+        "approximate member count",
+        "handoff; no commitments"
+      ],
+      "interruptible": true,
+      "note": "Goals, not a fixed script; skip anything already answered"
+    },
+    {
+      "flow_id": "countryside",
+      "steps": [
+        "villa size",
+        "use pattern",
+        "Casuarina or Bougainvilla",
+        "visit planning (about 65 km from Swargate)"
+      ],
+      "interruptible": true,
+      "note": "Goals, not a fixed script; skip anything already answered"
+    },
+    {
+      "flow_id": "non_sales",
+      "steps": [
+        "broker -> partners@",
+        "job -> careers@",
+        "existing customer complaint -> human"
+      ],
+      "interruptible": true,
+      "note": "Goals, not a fixed script; skip anything already answered"
+    }
+  ]
+}

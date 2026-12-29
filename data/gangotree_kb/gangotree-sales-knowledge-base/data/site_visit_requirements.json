@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "published_hours": {
+    "value": "Sat-Sun 11:00-18:00; weekdays by appointment",
+    "applies_to": [
+      "GH-PREET"
+    ],
+    "for_other_projects": null,
+    "provenance": {
+      "source_id": "p_preet",
+      "source_url": "https://gangotreehomes.com/project-preet.html",
+      "source_title": "Project page: preet",
+      "source_type": "official_website",
+      "extracted_at": "2026-12-28",
+      "published_at": null,
+      "snapshot_date": "2026-10-16",
+      "verification_status": "VERIFIED_OFFICIAL",
+      "confidence": "high",
+      "supporting_text": "Preet page"
+    }
+  },
+  "sales_office": "802-804, Siddharth Towers-1, Kothrud, Pune 411038",
+  "contact_person": null,
+  "preparation": null,
+  "map_pin_note": {
+    "value": "Nav Rahul page says a map pin is sent the day before",
+    "provenance": {
+      "source_id": "p_nav",
+      "source_url": "http://www.gangotreehomes.com/project-nav-rahul.html",
+      "source_title": "Nav Rahul",
+      "source_type": "official_website",
+      "extracted_at": "2026-12-28",
+      "published_at": null,
+      "snapshot_date": null,
+      "verification_status": "VERIFIED_OFFICIAL",
+      "confidence": "high",
+      "supporting_text": "Search excerpt"
+    }
+  },
+  "collect": [
+    "customer_name",
+    "phone",
+    "project_id",
+    "preferred_date",
+    "preferred_time",
+    "visitor_count",
+    "decision_makers_attending",
+    "special_requirements"
+  ],
+  "system_fields": [
+    "assigned_salesperson",
+    "status",
+    "idempotency_key",
+    "slot_id"
+  ],
+  "statuses": [
+    "REQUESTED",
+    "SLOT_HELD",
+    "CONFIRMED",
+    "RESCHEDULED",
+    "CANCELLED",
+    "ATTENDED",
+    "NO_SHOW"
+  ],
+  "rule": "Say \"requested\", never \"confirmed\", until the backend returns CONFIRMED"
+}

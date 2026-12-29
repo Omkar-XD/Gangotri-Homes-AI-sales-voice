@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 16,
+  "records": [
+    {
+      "project_id": "GH-NAVRAHUL",
+      "name": "Nav Rahul",
+      "category": "residential",
+      "locality": "Erandwane (Prabhat Road)",
+      "configurations": [
+        "3 BHK",
+        "4 BHK"
+      ],
+      "rera": "PR1260002600558",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-PREET",
+      "name": "Preet",
+      "category": "residential",
+      "locality": "Wakdewadi, Shivajinagar",
+      "configurations": [
+        "2 BHK",
+        "3 BHK"
+      ],
+      "rera": "PR1260002502943",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "name": "Dashabhuja",
+      "category": "residential",
+      "locality": "Kothrud (Rambaug Colony)",
+      "configurations": [
+        "1.5 BHK",
+        "2 BHK",
+        "3 BHK"
+      ],
+      "rera": "P52100052817",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "name": "Premanand",
+      "category": "residential",
+      "locality": "Navi Peth / Sadashiv Peth",
+      "configurations": [
+        "2 BHK",
+        "3 BHK"
+      ],
+      "rera": "P52100055780",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "name": "Prajakta",
+      "category": "residential",
+      "locality": "Karvenagar",
+      "configurations": [
+        "2.5 BHK",
+        "3 BHK"
+      ],
+      "rera": "P52100046043",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "name": "Manisha Park",
+      "category": "residential",
+      "locality": "Kothrud (Dahanukar Colony)",
+      "configurations": [
+        "1 RK",
+        "1 BHK",
+        "2 BHK"
+      ],
+      "rera": "P52100053735",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "name": "Pushpalata",
+      "category": "residential",
+      "locality": "Kothrud (Dahanukar Colony)",
+      "configurations": [
+        "1 BHK",
+        "2 BHK",
+        "3 BHK"
+      ],
+      "rera": null,
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "name": "Vidurkrupa",
+      "category": "residential",
+      "locality": "Kothrud",
+      "configurations": [
+        "2 BHK",
+        "3 BHK"
+      ],
+      "rera": "PR1260002500335",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "name": "Laxmi Krupa",
+      "category": "residential",
+      "locality": "Kothrud (Paramhansnagar)",
+      "configurations": [
+        "2 BHK",
+        "3 BHK"
+      ],
+      "rera": "P52100045252",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-GANESHDEEP",
+      "name": "Ganeshdeep",
+      "category": "commercial",
+      "locality": "Kothrud (Mayur Colony)",
+      "configurations": [
+        "Retail",
+        "Office"
+      ],
+      "rera": null,
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": false
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA-COM",
+      "name": "Laxmi Krupa Commercial",
+      "category": "commercial",
+      "locality": "Kothrud (Paramhansnagar)",
+      "configurations": [
+        "Retail",
+        "Office"
+      ],
+      "rera": "P52100045252",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "name": "Casuarina Villaments",
+      "category": "countryside",
+      "locality": "Kurunji, Bhor",
+      "configurations": [
+        "1 BHK studio"
+      ],
+      "rera": "P52100010452, P52100080636",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "name": "Casuarina Premium Villas",
+      "category": "countryside",
+      "locality": "Kurunji, Bhor",
+      "configurations": [
+        "1 BHK villa"
+      ],
+      "rera": "P52100010452, P52100080636",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "name": "Casuarina Country Homes",
+      "category": "countryside",
+      "locality": "Kurunji, Bhor",
+      "configurations": [
+        "2 BHK"
+      ],
+      "rera": "P52100010452, P52100080636",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "name": "Casuarina Forest Villas",
+      "category": "countryside",
+      "locality": "Kurunji, Bhor",
+      "configurations": [
+        "3 BHK"
+      ],
+      "rera": "P52100010452, P52100080636",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    },
+    {
+      "project_id": "GH-BOUGAINVILLA",
+      "name": "Bougainvilla Bhatghar Backwater",
+      "category": "countryside",
+      "locality": "Pasure, Bhor",
+      "configurations": [
+        "1 BHK villa",
+        "3 BHK villa"
+      ],
+      "rera": "P52100011902",
+      "developer_possession_date": null,
+      "official_price": null,
+      "may_recommend": true
+    }
+  ]
+}

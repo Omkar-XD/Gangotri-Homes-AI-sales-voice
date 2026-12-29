@@ -1,0 +1,395 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 36,
+  "never_collect": [
+    "bank details",
+    "account/card numbers",
+    "Aadhaar/PAN or any ID document",
+    "income proof",
+    "caste, religion or similar personal traits"
+  ],
+  "stages": {
+    "1": "use, locality, configuration",
+    "2": "purpose, possession need, timeline, budget",
+    "3": "name/number, decision makers, visit"
+  },
+  "records": [
+    {
+      "field": "preferred_language",
+      "type": "enum",
+      "requirement": "auto",
+      "why": "Talk naturally",
+      "ask_when": "Detect from speech; never ask first",
+      "example_question": null,
+      "allowed_values": [
+        "mr",
+        "hi",
+        "en-IN",
+        "mixed"
+      ]
+    },
+    {
+      "field": "customer_name",
+      "type": "string",
+      "requirement": "mandatory_for_callback",
+      "why": "Address and record",
+      "ask_when": "After first useful answer",
+      "example_question": "May I know your name?",
+      "allowed_values": null
+    },
+    {
+      "field": "phone",
+      "type": "e164",
+      "requirement": "mandatory_for_callback",
+      "why": "Follow-up",
+      "ask_when": "Take from caller ID and confirm",
+      "example_question": "Shall we use this same number?",
+      "allowed_values": null
+    },
+    {
+      "field": "property_use",
+      "type": "enum",
+      "requirement": "mandatory",
+      "why": "Splits the catalogue",
+      "ask_when": "Stage 1",
+      "example_question": "Are you looking for a home, a commercial space, a countryside home, or society redevelopment?",
+      "allowed_values": [
+        "residential",
+        "commercial",
+        "countryside",
+        "redevelopment"
+      ]
+    },
+    {
+      "field": "preferred_locality",
+      "type": "string[]",
+      "requirement": "mandatory",
+      "why": "Main filter",
+      "ask_when": "Stage 1",
+      "example_question": "Which area of Pune do you prefer?",
+      "allowed_values": null
+    },
+    {
+      "field": "preferred_bhk",
+      "type": "string[]",
+      "requirement": "mandatory_if_home",
+      "why": "Main filter",
+      "ask_when": "Stage 1",
+      "example_question": "How many bedrooms are you looking for?",
+      "allowed_values": null
+    },
+    {
+      "field": "preferred_project",
+      "type": "project_id",
+      "requirement": "optional",
+      "why": "Skip discovery if known",
+      "ask_when": "If caller names it",
+      "example_question": null,
+      "allowed_values": null
+    },
+    {
+      "field": "property_type",
+      "type": "enum",
+      "requirement": "optional",
+      "why": "Flat vs villa",
+      "ask_when": "Stage 1 if unclear",
+      "example_question": "A flat, or a villa?",
+      "allowed_values": [
+        "apartment",
+        "villa",
+        "office",
+        "shop"
+      ]
+    },
+    {
+      "field": "min_carpet_sqft",
+      "type": "int",
+      "requirement": "optional",
+      "why": "Size fit",
+      "ask_when": "Stage 2",
+      "example_question": "Do you have a minimum carpet area in mind?",
+      "allowed_values": null
+    },
+    {
+      "field": "floor_preference",
+      "type": "string",
+      "requirement": "optional",
+      "why": "Inventory match",
+      "ask_when": "Stage 3",
+      "example_question": "Any floor preference?",
+      "allowed_values": null
+    },
+    {
+      "field": "parking_need",
+      "type": "int",
+      "requirement": "optional",
+      "why": "Constraint",
+      "ask_when": "Stage 3",
+      "example_question": "How many vehicles need parking?",
+      "allowed_values": null
+    },
+    {
+      "field": "must_have_amenities",
+      "type": "string[]",
+      "requirement": "optional",
+      "why": "Fit",
+      "ask_when": "Stage 2",
+      "example_question": "Is there any amenity you cannot do without?",
+      "allowed_values": null
+    },
+    {
+      "field": "city_current",
+      "type": "string",
+      "requirement": "optional",
+      "why": "Visit planning",
+      "ask_when": "Stage 3",
+      "example_question": "Where are you based currently?",
+      "allowed_values": null
+    },
+    {
+      "field": "contact_channel",
+      "type": "enum",
+      "requirement": "mandatory_for_followup",
+      "why": "Consent",
+      "ask_when": "Before sending anything",
+      "example_question": "Should we send it on WhatsApp, or would you prefer a call?",
+      "allowed_values": [
+        "whatsapp",
+        "call",
+        "email",
+        "sms"
+      ]
+    },
+    {
+      "field": "budget_total_inr",
+      "type": "money_range",
+      "requirement": "recommended",
+      "why": "Filter and priority",
+      "ask_when": "Stage 2, after showing interest",
+      "example_question": "What total budget range are you comfortable with?",
+      "allowed_values": null
+    },
+    {
+      "field": "budget_flexibility",
+      "type": "enum",
+      "requirement": "optional",
+      "why": "Alternatives",
+      "ask_when": "Only if near boundary",
+      "example_question": "Is there some flexibility in that?",
+      "allowed_values": [
+        "fixed",
+        "some",
+        "open"
+      ]
+    },
+    {
+      "field": "budget_includes_charges",
+      "type": "bool",
+      "requirement": "optional",
+      "why": "Avoid mismatch",
+      "ask_when": "With budget",
+      "example_question": "Does that include stamp duty and registration?",
+      "allowed_values": null
+    },
+    {
+      "field": "funding",
+      "type": "enum",
+      "requirement": "optional",
+      "why": "Loan help",
+      "ask_when": "Stage 3",
+      "example_question": "Are you planning a home loan?",
+      "allowed_values": [
+        "loan",
+        "self",
+        "mixed",
+        "undecided"
+      ]
+    },
+    {
+      "field": "loan_status",
+      "type": "enum",
+      "requirement": "only_if_volunteered",
+      "why": "Readiness",
+      "ask_when": "Never push",
+      "example_question": null,
+      "allowed_values": [
+        "pre_approved",
+        "applied",
+        "not_started"
+      ]
+    },
+    {
+      "field": "purpose",
+      "type": "enum",
+      "requirement": "recommended",
+      "why": "Fit",
+      "ask_when": "Stage 2",
+      "example_question": "Is this for your own use or as an investment?",
+      "allowed_values": [
+        "self_use",
+        "investment",
+        "both"
+      ]
+    },
+    {
+      "field": "reason",
+      "type": "string",
+      "requirement": "optional",
+      "why": "Context",
+      "ask_when": "Only if it flows",
+      "example_question": null,
+      "allowed_values": null
+    },
+    {
+      "field": "purchase_timeline",
+      "type": "enum",
+      "requirement": "recommended",
+      "why": "Priority",
+      "ask_when": "Stage 2",
+      "example_question": "When are you hoping to buy?",
+      "allowed_values": [
+        "0-3m",
+        "3-6m",
+        "6-12m",
+        "12m+",
+        "exploring"
+      ]
+    },
+    {
+      "field": "possession_need",
+      "type": "enum",
+      "requirement": "recommended",
+      "why": "Hard filter",
+      "ask_when": "Stage 2",
+      "example_question": "Do you need ready-to-move, or is under-construction fine?",
+      "allowed_values": [
+        "ready",
+        "within_1y",
+        "within_2y",
+        "flexible"
+      ]
+    },
+    {
+      "field": "current_housing",
+      "type": "enum",
+      "requirement": "optional",
+      "why": "Urgency",
+      "ask_when": "Only if volunteered",
+      "example_question": null,
+      "allowed_values": [
+        "rent",
+        "own",
+        "family"
+      ]
+    },
+    {
+      "field": "comparing_others",
+      "type": "bool",
+      "requirement": "optional",
+      "why": "Objection handling",
+      "ask_when": "Stage 3",
+      "example_question": "Are you seeing other options too?",
+      "allowed_values": null
+    },
+    {
+      "field": "is_primary_decider",
+      "type": "bool",
+      "requirement": "optional",
+      "why": "Visit planning",
+      "ask_when": "Before booking visit",
+      "example_question": "Who else will be deciding with you?",
+      "allowed_values": null
+    },
+    {
+      "field": "decision_makers_attending",
+      "type": "bool",
+      "requirement": "optional",
+      "why": "Visit quality",
+      "ask_when": "While booking visit",
+      "example_question": "Will they join the visit?",
+      "allowed_values": null
+    },
+    {
+      "field": "wants_brochure",
+      "type": "bool",
+      "requirement": "capture_when_expressed",
+      "why": "Next action",
+      "ask_when": "When caller signals it",
+      "example_question": "Shall I have the brochure sent to you?",
+      "allowed_values": null
+    },
+    {
+      "field": "wants_details",
+      "type": "bool",
+      "requirement": "capture_when_expressed",
+      "why": "Next action",
+      "ask_when": "When caller signals it",
+      "example_question": null,
+      "allowed_values": null
+    },
+    {
+      "field": "wants_price",
+      "type": "bool",
+      "requirement": "capture_when_expressed",
+      "why": "Next action",
+      "ask_when": "When caller signals it",
+      "example_question": null,
+      "allowed_values": null
+    },
+    {
+      "field": "wants_callback",
+      "type": "bool",
+      "requirement": "capture_when_expressed",
+      "why": "Next action",
+      "ask_when": "When caller signals it",
+      "example_question": "Would you like our sales executive to call you?",
+      "allowed_values": null
+    },
+    {
+      "field": "wants_human",
+      "type": "bool",
+      "requirement": "capture_when_expressed",
+      "why": "Next action",
+      "ask_when": "When caller signals it",
+      "example_question": null,
+      "allowed_values": null
+    },
+    {
+      "field": "visit_interest",
+      "type": "bool",
+      "requirement": "capture_when_expressed",
+      "why": "Next action",
+      "ask_when": "When caller signals it",
+      "example_question": "Would you like to see the site?",
+      "allowed_values": null
+    },
+    {
+      "field": "visit_requested",
+      "type": "bool",
+      "requirement": "capture_when_expressed",
+      "why": "Next action",
+      "ask_when": "When caller signals it",
+      "example_question": "Which day suits you?",
+      "allowed_values": null
+    },
+    {
+      "field": "visited_before",
+      "type": "bool",
+      "requirement": "capture_when_expressed",
+      "why": "Next action",
+      "ask_when": "When caller signals it",
+      "example_question": "Have you visited us before?",
+      "allowed_values": null
+    },
+    {
+      "field": "wants_booking_info",
+      "type": "bool",
+      "requirement": "capture_when_expressed",
+      "why": "Next action",
+      "ask_when": "When caller signals it",
+      "example_question": null,
+      "allowed_values": null
+    }
+  ]
+}

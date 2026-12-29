@@ -1,0 +1,1613 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 34,
+  "records": [
+    {
+      "project_id": "GH-NAVRAHUL",
+      "full_address": "Lane No. 9, Prabhat Road, Erandwane, Pune 411004",
+      "locality": "Erandwane (Prabhat Road)",
+      "city": "Pune",
+      "pin_code": "411004",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=Lane%20No.%209,%20Prabhat%20Road,%20Erandwane,%20Pune%20411004",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "transit",
+          "name": "Pune Railway Station",
+          "distance_km": 5.5,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_nav",
+        "source_url": "http://www.gangotreehomes.com/project-nav-rahul.html",
+        "source_title": "Nav Rahul",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Nav Rahul"
+      }
+    },
+    {
+      "project_id": "GH-PREET",
+      "full_address": "25A/1-A, Final Plot 36, Preet Apartment Condominium, Building C, Mumbai-Pune Road, Wakdewadi, Shivajinagar, Pune 411003",
+      "locality": "Wakdewadi, Shivajinagar",
+      "city": "Pune",
+      "pin_code": "411003",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=25A/1-A,%20Final%20Plot%2036,%20Preet%20Apartment%20Condominium,%20Building%20C,%20Mumbai-Pune%20Road,%20Wakdewadi,%20Shivajinagar,%20Pune%20411003",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "transit",
+          "name": "Shivajinagar Railway Station",
+          "distance_km": 1.4,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Shivajinagar Bus Stand",
+          "distance_km": 1.6,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Pune Railway Station",
+          "distance_km": 4.0,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Pune Airport",
+          "distance_km": 11.0,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Sancheti Hospital",
+          "distance_km": 2.2,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Fergusson College",
+          "distance_km": 2.4,
+          "inside_project": false
+        },
+        {
+          "type": "shopping",
+          "name": "FC Road",
+          "distance_km": 2.7,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_preet",
+        "source_url": "https://gangotreehomes.com/project-preet.html",
+        "source_title": "Project page: preet",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Preet"
+      }
+    },
+    {
+      "project_id": "GH-DASHABHUJA",
+      "full_address": "86 Paud Road, Rambaug Colony, Kothrud, Pune 411038",
+      "locality": "Kothrud (Rambaug Colony)",
+      "city": "Pune",
+      "pin_code": "411038",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=86%20Paud%20Road,%20Rambaug%20Colony,%20Kothrud,%20Pune%20411038",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "transit",
+          "name": "Kothrud Bus Depot",
+          "distance_km": 0.8,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Vanaz Metro",
+          "distance_km": 1.6,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Anand Nagar Metro",
+          "distance_km": 2.4,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Pune Airport",
+          "distance_km": 17.0,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Shashwat Hospital",
+          "distance_km": 1.2,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Sahyadri Hospital",
+          "distance_km": 1.9,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Mantri Hospital",
+          "distance_km": 2.5,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Vidya Niketan School",
+          "distance_km": 0.92,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Jog College",
+          "distance_km": 0.925,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Kalmadi Shamarao HS",
+          "distance_km": 1.1,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "MIT-WPU",
+          "distance_km": 2.0,
+          "inside_project": false
+        },
+        {
+          "type": "shopping",
+          "name": "Bhagwati Mini Market",
+          "distance_km": 0.78,
+          "inside_project": false
+        },
+        {
+          "type": "recreation",
+          "name": "City Pride Multiplex",
+          "distance_km": 1.4,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_dashabhuja",
+        "source_url": "https://gangotreehomes.com/project-dashabhuja.html",
+        "source_title": "Project page: dashabhuja",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Dashabhuja"
+      }
+    },
+    {
+      "project_id": "GH-PREMANAND",
+      "full_address": "Navi Peth, Pune 411030",
+      "locality": "Navi Peth / Sadashiv Peth",
+      "city": "Pune",
+      "pin_code": "411030",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=Navi%20Peth,%20Pune%20411030",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "transit",
+          "name": "Manapa Bhavan Metro",
+          "distance_km": 1.6,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Nal Stop Metro",
+          "distance_km": 2.4,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Pune Railway Station",
+          "distance_km": 4.5,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Pune Airport",
+          "distance_km": 12.0,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Sabane Hospital",
+          "distance_km": 0.45,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Vishwaniranjan Eye Hospital",
+          "distance_km": 0.7,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Shripal Hospital",
+          "distance_km": 0.9,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Deenanath Mangeshkar",
+          "distance_km": 2.8,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Nutan Marathi Vidyalaya",
+          "distance_km": 0.6,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "SP College",
+          "distance_km": 1.2,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Bharati Vidyapeeth",
+          "distance_km": 1.8,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "BMCC",
+          "distance_km": 2.5,
+          "inside_project": false
+        },
+        {
+          "type": "recreation",
+          "name": "Sarasbaug",
+          "distance_km": 0.7,
+          "inside_project": false
+        },
+        {
+          "type": "recreation",
+          "name": "Peshwe Park",
+          "distance_km": 1.2,
+          "inside_project": false
+        },
+        {
+          "type": "shopping",
+          "name": "Tilak Road Market",
+          "distance_km": 0.8,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_premanand",
+        "source_url": "https://gangotreehomes.com/project-premanand.html",
+        "source_title": "Project page: premanand",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Premanand"
+      }
+    },
+    {
+      "project_id": "GH-PRAJAKTA",
+      "full_address": "Karvenagar, Kothrud, Pune 411052",
+      "locality": "Karvenagar",
+      "city": "Pune",
+      "pin_code": "411052",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=Karvenagar,%20Kothrud,%20Pune%20411052",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "transit",
+          "name": "Karvenagar Bus Stop",
+          "distance_km": 0.5,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Nal Stop Metro",
+          "distance_km": 2.0,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Vanaz Metro",
+          "distance_km": 2.6,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Pune Airport",
+          "distance_km": 16.0,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Jagtap Clinic",
+          "distance_km": 0.7,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Lokmanya Hospital",
+          "distance_km": 2.0,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Sahyadri Hospital",
+          "distance_km": 2.2,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Deenanath Mangeshkar",
+          "distance_km": 2.5,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Karvenagar Schools",
+          "distance_km": 0.6,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Cummins College",
+          "distance_km": 2.0,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "MIT-WPU",
+          "distance_km": 2.4,
+          "inside_project": false
+        },
+        {
+          "type": "shopping",
+          "name": "Karvenagar Market",
+          "distance_km": 0.45,
+          "inside_project": false
+        },
+        {
+          "type": "recreation",
+          "name": "Vetal Tekdi",
+          "distance_km": 2.0,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_prajakta",
+        "source_url": "https://gangotreehomes.com/project-prajakta.html",
+        "source_title": "Project page: prajakta",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Prajakta"
+      }
+    },
+    {
+      "project_id": "GH-MANISHAPARK",
+      "full_address": "CTS 638, Plot 169, Survey 26, Dahanukar Colony, Kothrud, Pune 411038",
+      "locality": "Kothrud (Dahanukar Colony)",
+      "city": "Pune",
+      "pin_code": "411038",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=CTS%20638,%20Plot%20169,%20Survey%2026,%20Dahanukar%20Colony,%20Kothrud,%20Pune%20411038",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "transit",
+          "name": "Karve Road stop",
+          "distance_km": 0.45,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Vanaz Metro",
+          "distance_km": 1.4,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Anand Nagar Metro",
+          "distance_km": 2.1,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Pune Airport",
+          "distance_km": 17.0,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Shashwat Hospital",
+          "distance_km": 0.6,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Kamal Netra",
+          "distance_km": 0.7,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Suyash Hospital",
+          "distance_km": 0.8,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Sahyadri Hospital",
+          "distance_km": 2.0,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "New India School",
+          "distance_km": 0.65,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Bal Shikshan Mandir",
+          "distance_km": 1.0,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "MIT-WPU",
+          "distance_km": 2.4,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Cummins College",
+          "distance_km": 3.0,
+          "inside_project": false
+        },
+        {
+          "type": "recreation",
+          "name": "City Pride Multiplex",
+          "distance_km": 1.6,
+          "inside_project": false
+        },
+        {
+          "type": "recreation",
+          "name": "Vetal Tekdi",
+          "distance_km": 2.4,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_manisha-park",
+        "source_url": "https://gangotreehomes.com/project-manisha-park.html",
+        "source_title": "Project page: manisha-park",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-12-12",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Manisha Park"
+      }
+    },
+    {
+      "project_id": "GH-PUSHPALATA",
+      "full_address": "Dahanukar Colony, Kothrud, Pune 411038",
+      "locality": "Kothrud (Dahanukar Colony)",
+      "city": "Pune",
+      "pin_code": "411038",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=Dahanukar%20Colony,%20Kothrud,%20Pune%20411038",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "transit",
+          "name": "Karve Road PMPML",
+          "distance_km": 0.5,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Vanaz Metro",
+          "distance_km": 1.4,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Anand Nagar Metro",
+          "distance_km": 2.1,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Pune Airport",
+          "distance_km": 17.0,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Shashwat Hospital",
+          "distance_km": 0.65,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Kamal Netra",
+          "distance_km": 0.75,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Suyash Hospital",
+          "distance_km": 0.85,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Sahyadri Hospital",
+          "distance_km": 2.0,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "New India School",
+          "distance_km": 0.7,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Bal Shikshan Mandir",
+          "distance_km": 1.0,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "MIT-WPU",
+          "distance_km": 2.4,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Cummins College",
+          "distance_km": 3.0,
+          "inside_project": false
+        },
+        {
+          "type": "recreation",
+          "name": "City Pride Multiplex",
+          "distance_km": 1.6,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_pushpalata",
+        "source_url": "https://gangotreehomes.com/project-pushpalata.html",
+        "source_title": "Project page: pushpalata",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Pushpalata"
+      }
+    },
+    {
+      "project_id": "GH-VIDURKRUPA",
+      "full_address": "Kothrud, Pune 411038 (street address not published)",
+      "locality": "Kothrud",
+      "city": "Pune",
+      "pin_code": "411038",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=Kothrud,%20Pune%20411038%20(street%20address%20not%20published)",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "transit",
+          "name": "Kothrud Bus Depot",
+          "distance_km": 0.8,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Vanaz Metro",
+          "distance_km": 1.4,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Anand Nagar Metro",
+          "distance_km": 2.1,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Pune Airport",
+          "distance_km": 17.0,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Rode Hospital",
+          "distance_km": 0.9,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Krishna Hospital",
+          "distance_km": 1.2,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Sahyadri Hospital",
+          "distance_km": 1.5,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Deenanath Mangeshkar",
+          "distance_km": 3.6,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "New India School",
+          "distance_km": 0.8,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Bal Shikshan Mandir",
+          "distance_km": 1.0,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "MIT-WPU",
+          "distance_km": 2.0,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Cummins College",
+          "distance_km": 3.2,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_vidurkrupa",
+        "source_url": "https://gangotreehomes.com/project-vidurkrupa.html",
+        "source_title": "Project page: vidurkrupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Vidurkrupa"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA",
+      "full_address": "Plot 33, Survey 89-90, Paramhansnagar, Paud Road, Kothrud, Pune 411038",
+      "locality": "Kothrud (Paramhansnagar)",
+      "city": "Pune",
+      "pin_code": "411038",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=Plot%2033,%20Survey%2089-90,%20Paramhansnagar,%20Paud%20Road,%20Kothrud,%20Pune%20411038",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "transit",
+          "name": "Vanaz Metro",
+          "distance_km": 0.5,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Anand Nagar Metro",
+          "distance_km": 1.8,
+          "inside_project": false
+        },
+        {
+          "type": "transit",
+          "name": "Pune Airport",
+          "distance_km": 17.0,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Sahyadri Hospital",
+          "distance_km": 1.5,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Shashwat Hospital",
+          "distance_km": 1.8,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Lokmanya Hospital",
+          "distance_km": 2.4,
+          "inside_project": false
+        },
+        {
+          "type": "hospital",
+          "name": "Deenanath Mangeshkar",
+          "distance_km": 3.6,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "New India School",
+          "distance_km": 0.9,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Bal Shikshan Mandir",
+          "distance_km": 1.2,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "MIT-WPU",
+          "distance_km": 1.8,
+          "inside_project": false
+        },
+        {
+          "type": "education",
+          "name": "Cummins College",
+          "distance_km": 3.4,
+          "inside_project": false
+        },
+        {
+          "type": "business",
+          "name": "Wipro SEZ",
+          "distance_km": 1.4,
+          "inside_project": false
+        },
+        {
+          "type": "recreation",
+          "name": "City Pride Multiplex",
+          "distance_km": 2.0,
+          "inside_project": false
+        },
+        {
+          "type": "recreation",
+          "name": "Vetal Tekdi",
+          "distance_km": 2.8,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_laxmi-krupa",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa.html",
+        "source_title": "Project page: laxmi-krupa",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Laxmi Krupa"
+      }
+    },
+    {
+      "project_id": "GH-GANESHDEEP",
+      "full_address": "Mayur Colony, Kothrud, Pune 411038",
+      "locality": "Kothrud (Mayur Colony)",
+      "city": "Pune",
+      "pin_code": "411038",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=Mayur%20Colony,%20Kothrud,%20Pune%20411038",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "p_ganeshdeep",
+        "source_url": "https://gangotreehomes.com/project-ganeshdeep.html",
+        "source_title": "Project page: ganeshdeep",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-16",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Ganeshdeep"
+      }
+    },
+    {
+      "project_id": "GH-LAXMIKRUPA-COM",
+      "full_address": "Paramhansnagar, Paud Road, Kothrud, Pune 411038",
+      "locality": "Kothrud (Paramhansnagar)",
+      "city": "Pune",
+      "pin_code": "411038",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=Paramhansnagar,%20Paud%20Road,%20Kothrud,%20Pune%20411038",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "p_laxmi-krupa-commercial",
+        "source_url": "https://gangotreehomes.com/project-laxmi-krupa-commercial.html",
+        "source_title": "Project page: laxmi-krupa-commercial",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": "2026-10-25",
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Laxmi Krupa Commercial"
+      }
+    },
+    {
+      "project_id": "GH-SUHRUD",
+      "full_address": "Erandwane, Pune",
+      "locality": "Erandwane",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Suhrud"
+      }
+    },
+    {
+      "project_id": "GH-SIDDHARTH",
+      "full_address": "Erandwane, Pune",
+      "locality": "Erandwane",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Siddharth"
+      }
+    },
+    {
+      "project_id": "GH-DHANVANTARI",
+      "full_address": "Kothrud, Pune",
+      "locality": "Kothrud",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Dhanvantari"
+      }
+    },
+    {
+      "project_id": "GH-PRIYADARSHAN",
+      "full_address": "Kothrud, Pune",
+      "locality": "Kothrud",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Priyadarshan"
+      }
+    },
+    {
+      "project_id": "GH-PRABHAKARSMRUTI",
+      "full_address": "Kothrud (Dahanukar Colony), Pune",
+      "locality": "Kothrud (Dahanukar Colony)",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Prabhakar Smruti"
+      }
+    },
+    {
+      "project_id": "GH-SALEEL",
+      "full_address": "Sahakar Nagar, Pune",
+      "locality": "Sahakar Nagar",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Saleel"
+      }
+    },
+    {
+      "project_id": "GH-POOJANIWAS",
+      "full_address": "Katraj, Pune",
+      "locality": "Katraj",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Pooja Niwas"
+      }
+    },
+    {
+      "project_id": "GH-CHANDRAHAS",
+      "full_address": "Fergusson College Road, Pune",
+      "locality": "Fergusson College Road",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Chandrahas"
+      }
+    },
+    {
+      "project_id": "GH-KSHITIJ23",
+      "full_address": "Parvati Paytha, Pune",
+      "locality": "Parvati Paytha",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Kshitij 23"
+      }
+    },
+    {
+      "project_id": "GH-SHUBHANGAN",
+      "full_address": "Pirangut, Pune",
+      "locality": "Pirangut",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Shubhangan"
+      }
+    },
+    {
+      "project_id": "GH-SUBHAMKAROTI",
+      "full_address": "Pirangut, Pune",
+      "locality": "Pirangut",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Subhamkaroti"
+      }
+    },
+    {
+      "project_id": "GH-SHUBHANKAR",
+      "full_address": "Yewalewadi, Pune",
+      "locality": "Yewalewadi",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "completed",
+        "source_url": "https://gangotreehomes.com/completed.html",
+        "source_title": "Completed Projects",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Shubhankar"
+      }
+    },
+    {
+      "project_id": "GH-CAS-VILLAMENTS",
+      "full_address": "G. No. 127, Village Kurunji-Male, near Kurunji Ashramshala, Tal. Bhor, Pune 412206",
+      "locality": "Kurunji, Bhor",
+      "city": "Pune district (Bhor taluka)",
+      "pin_code": "412206",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=G.%20No.%20127,%20Village%20Kurunji-Male,%20near%20Kurunji%20Ashramshala,%20Tal.%20Bhor,%20Pune%20412206",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "p_villaments",
+        "source_url": "https://gangotreehomes.com/casuarina-villaments.html",
+        "source_title": "Casuarina villaments",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Casuarina Villaments"
+      }
+    },
+    {
+      "project_id": "GH-CAS-PREMIUM",
+      "full_address": "G. No. 127, Village Kurunji-Male, near Kurunji Ashramshala, Tal. Bhor, Pune 412206",
+      "locality": "Kurunji, Bhor",
+      "city": "Pune district (Bhor taluka)",
+      "pin_code": "412206",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=G.%20No.%20127,%20Village%20Kurunji-Male,%20near%20Kurunji%20Ashramshala,%20Tal.%20Bhor,%20Pune%20412206",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "p_premium-villas",
+        "source_url": "https://gangotreehomes.com/casuarina-premium-villas.html",
+        "source_title": "Casuarina premium-villas",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Casuarina Premium Villas"
+      }
+    },
+    {
+      "project_id": "GH-CAS-COUNTRY",
+      "full_address": "G. No. 127, Village Kurunji-Male, near Kurunji Ashramshala, Tal. Bhor, Pune 412206",
+      "locality": "Kurunji, Bhor",
+      "city": "Pune district (Bhor taluka)",
+      "pin_code": "412206",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=G.%20No.%20127,%20Village%20Kurunji-Male,%20near%20Kurunji%20Ashramshala,%20Tal.%20Bhor,%20Pune%20412206",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "landmark",
+          "name": "Bhor Town",
+          "distance_km": 20.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Rajgad Fort",
+          "distance_km": 25.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Bhatghar Dam",
+          "distance_km": 26.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Necklace Point",
+          "distance_km": 32.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Swargate Pune",
+          "distance_km": 65.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Mahabaleshwar",
+          "distance_km": 131.0,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_country-homes",
+        "source_url": "https://gangotreehomes.com/casuarina-country-homes.html",
+        "source_title": "Casuarina country-homes",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Casuarina Country Homes"
+      }
+    },
+    {
+      "project_id": "GH-CAS-FOREST",
+      "full_address": "G. No. 127, Village Kurunji-Male, near Kurunji Ashramshala, Tal. Bhor, Pune 412206",
+      "locality": "Kurunji, Bhor",
+      "city": "Pune district (Bhor taluka)",
+      "pin_code": "412206",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=G.%20No.%20127,%20Village%20Kurunji-Male,%20near%20Kurunji%20Ashramshala,%20Tal.%20Bhor,%20Pune%20412206",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "landmark",
+          "name": "Bhor Town",
+          "distance_km": 20.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Rajgad Fort",
+          "distance_km": 25.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Bhatghar Dam",
+          "distance_km": 26.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Necklace Point",
+          "distance_km": 32.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Swargate Pune",
+          "distance_km": 65.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Mahabaleshwar",
+          "distance_km": 131.0,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_forest-villas",
+        "source_url": "https://gangotreehomes.com/casuarina-forest-villas.html",
+        "source_title": "Casuarina forest-villas",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Casuarina Forest Villas"
+      }
+    },
+    {
+      "project_id": "GH-BOUGAINVILLA",
+      "full_address": "Gat No. 623, 630 & 631, Village Pasure, Tal. Bhor, Pune 412206",
+      "locality": "Pasure, Bhor",
+      "city": "Pune district (Bhor taluka)",
+      "pin_code": "412206",
+      "latitude": null,
+      "longitude": null,
+      "maps_link": "https://www.google.com/maps/dir/?api=1&destination=Gat%20No.%20623,%20630%20%26%20631,%20Village%20Pasure,%20Tal.%20Bhor,%20Pune%20412206",
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [
+        {
+          "type": "landmark",
+          "name": "Bhor",
+          "distance_km": 16.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Necklace Point",
+          "distance_km": 20.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Bhatghar Dam",
+          "distance_km": 22.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Kapurhol",
+          "distance_km": 33.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Saswad",
+          "distance_km": 47.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Rajgad Fort",
+          "distance_km": 52.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Katraj",
+          "distance_km": 55.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Swargate",
+          "distance_km": 63.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Chandani Chowk",
+          "distance_km": 65.0,
+          "inside_project": false
+        },
+        {
+          "type": "landmark",
+          "name": "Mahabaleshwar",
+          "distance_km": 124.0,
+          "inside_project": false
+        }
+      ],
+      "distance_basis": "As published by developer; method not verified",
+      "provenance": {
+        "source_id": "p_bougainvilla",
+        "source_url": "https://gangotreehomes.com/project-bougainvilla.html",
+        "source_title": "Project page: bougainvilla",
+        "source_type": "official_website",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "VERIFIED_OFFICIAL",
+        "confidence": "high",
+        "supporting_text": "Location of Bougainvilla Bhatghar Backwater"
+      }
+    },
+    {
+      "project_id": "GH-EXT-PRANALI",
+      "full_address": null,
+      "locality": "Kothrud (Rambaug Colony)",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "sy_pran",
+        "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-pranali/339451/project",
+        "source_title": "Square Yards: Pranali",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "Location of Pranali"
+      }
+    },
+    {
+      "project_id": "GH-EXT-TULIP",
+      "full_address": null,
+      "locality": "Kothrud",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "sy_tul",
+        "source_url": "https://www.squareyards.com/pune-residential-property/gangotree-tulip/324063/project",
+        "source_title": "Square Yards: Tulip",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "Location of Tulip"
+      }
+    },
+    {
+      "project_id": "GH-EXT-SANGEETDHARA",
+      "full_address": null,
+      "locality": "Kothrud",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "sy_list",
+        "source_url": "https://www.squareyards.com/projects-by-gangotree-homes-in-pune",
+        "source_title": "Square Yards: developer list",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "Location of Sangeetdhara"
+      }
+    },
+    {
+      "project_id": "GH-EXT-SHAKUNTALA",
+      "full_address": null,
+      "locality": "Sadashiv Peth",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "sy_list",
+        "source_url": "https://www.squareyards.com/projects-by-gangotree-homes-in-pune",
+        "source_title": "Square Yards: developer list",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "Location of Shakuntala"
+      }
+    },
+    {
+      "project_id": "GH-EXT-AABHA",
+      "full_address": null,
+      "locality": "Baner",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "sy_list",
+        "source_url": "https://www.squareyards.com/projects-by-gangotree-homes-in-pune",
+        "source_title": "Square Yards: developer list",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "Location of Aabha"
+      }
+    },
+    {
+      "project_id": "GH-EXT-KSHITIJ15",
+      "full_address": null,
+      "locality": "Parvati Paytha",
+      "city": "Pune",
+      "pin_code": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_link": null,
+      "maps_link_note": "Generated address search, not a verified site pin",
+      "nearby": [],
+      "distance_basis": null,
+      "provenance": {
+        "source_id": "sy_list",
+        "source_url": "https://www.squareyards.com/projects-by-gangotree-homes-in-pune",
+        "source_title": "Square Yards: developer list",
+        "source_type": "property_portal",
+        "extracted_at": "2026-12-28",
+        "published_at": null,
+        "snapshot_date": null,
+        "verification_status": "UNVERIFIED",
+        "confidence": "low",
+        "supporting_text": "Location of Kshitij 15"
+      }
+    }
+  ]
+}

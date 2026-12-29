@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 10,
+  "records": [
+    {
+      "rule_id": "price",
+      "trigger": "Any price, cost sheet, charges, payment plan, discount",
+      "priority": "HIGH",
+      "payload": [
+        "name",
+        "phone",
+        "language",
+        "project_id",
+        "collected_fields",
+        "question",
+        "call_summary"
+      ],
+      "if_no_human_available": "Create callback task; state no time promise unless SLA configured"
+    },
+    {
+      "rule_id": "inventory",
+      "trigger": "Availability, floor or unit choice, hold or booking",
+      "priority": "HIGH",
+      "payload": [
+        "name",
+        "phone",
+        "language",
+        "project_id",
+        "collected_fields",
+        "question",
+        "call_summary"
+      ],
+      "if_no_human_available": "Create callback task; state no time promise unless SLA configured"
+    },
+    {
+      "rule_id": "possession",
+      "trigger": "Possession or completion date",
+      "priority": "HIGH",
+      "payload": [
+        "name",
+        "phone",
+        "language",
+        "project_id",
+        "collected_fields",
+        "question",
+        "call_summary"
+      ],
+      "if_no_human_available": "Create callback task; state no time promise unless SLA configured"
+    },
+    {
+      "rule_id": "legal",
+      "trigger": "Title, agreement, approvals, RERA complaints, litigation",
+      "priority": "HIGH",
+      "payload": [
+        "name",
+        "phone",
+        "language",
+        "project_id",
+        "collected_fields",
+        "question",
+        "call_summary"
+      ],
+      "if_no_human_available": "Create callback task; state no time promise unless SLA configured"
+    },
+    {
+      "rule_id": "complaint",
+      "trigger": "Existing customer complaint or refund",
+      "priority": "URGENT",
+      "payload": [
+        "name",
+        "phone",
+        "language",
+        "project_id",
+        "collected_fields",
+        "question",
+        "call_summary"
+      ],
+      "if_no_human_available": "Create callback task; state no time promise unless SLA configured"
+    },
+    {
+      "rule_id": "human",
+      "trigger": "Caller asks for a person",
+      "priority": "URGENT",
+      "payload": [
+        "name",
+        "phone",
+        "language",
+        "project_id",
+        "collected_fields",
+        "question",
+        "call_summary"
+      ],
+      "if_no_human_available": "Create callback task; state no time promise unless SLA configured"
+    },
+    {
+      "rule_id": "commercial",
+      "trigger": "Commercial unit sizes or leasing",
+      "priority": "MEDIUM",
+      "payload": [
+        "name",
+        "phone",
+        "language",
+        "project_id",
+        "collected_fields",
+        "question",
+        "call_summary"
+      ],
+      "if_no_human_available": "Create callback task; state no time promise unless SLA configured"
+    },
+    {
+      "rule_id": "redevelopment",
+      "trigger": "Society enquiry",
+      "priority": "MEDIUM",
+      "payload": [
+        "name",
+        "phone",
+        "language",
+        "project_id",
+        "collected_fields",
+        "question",
+        "call_summary"
+      ],
+      "if_no_human_available": "Create callback task; state no time promise unless SLA configured"
+    },
+    {
+      "rule_id": "conflict",
+      "trigger": "Question touches an open conflict_id",
+      "priority": "HIGH",
+      "payload": [
+        "name",
+        "phone",
+        "language",
+        "project_id",
+        "collected_fields",
+        "question",
+        "call_summary"
+      ],
+      "if_no_human_available": "Create callback task; state no time promise unless SLA configured"
+    },
+    {
+      "rule_id": "misunderstanding",
+      "trigger": "Two failed clarifications or unsupported language",
+      "priority": "MEDIUM",
+      "payload": [
+        "name",
+        "phone",
+        "language",
+        "project_id",
+        "collected_fields",
+        "question",
+        "call_summary"
+      ],
+      "if_no_human_available": "Create callback task; state no time promise unless SLA configured"
+    }
+  ]
+}

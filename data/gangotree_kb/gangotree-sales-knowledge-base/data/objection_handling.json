@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-12-28",
+  "record_count": 9,
+  "records": [
+    {
+      "objection_id": "price_high",
+      "says": "The price is too high.",
+      "likely_concern": "Total outlay, loan EMI comfort, or comparing size",
+      "clarify": "What total range did you expect, and what size matters most?",
+      "response_en": "I understand. So I suggest the right thing, what total range were you planning for?",
+      "follow_up": "Is a smaller configuration or another locality acceptable?",
+      "handoff_when": "Any negotiation or discount request",
+      "basis": "AI-drafted; sales manager to approve"
+    },
+    {
+      "objection_id": "comparing",
+      "says": "I am comparing other projects.",
+      "likely_concern": "Wants a fair basis of comparison",
+      "clarify": "Which criteria matter: location, carpet area, date, price",
+      "response_en": "That makes sense. Which two or three things matter most to you? I can share the confirmed facts on those.",
+      "follow_up": "Shall I send the RERA number so you can check it alongside the others?",
+      "handoff_when": "Caller asks for a competitive offer",
+      "basis": "AI-drafted; sales manager to approve"
+    },
+    {
+      "objection_id": "family",
+      "says": "I need to discuss with family.",
+      "likely_concern": "Shared decision",
+      "clarify": "Who decides and what they will ask",
+      "response_en": "Of course. Would it help if your family saw the site with you?",
+      "follow_up": "Which weekend usually works for everyone?",
+      "handoff_when": "Family wants a meeting with sales",
+      "basis": "AI-drafted; sales manager to approve"
+    },
+    {
+      "objection_id": "not_ready",
+      "says": "I am not ready to buy.",
+      "likely_concern": "Early research or finances",
+      "clarify": "Rough timeline",
+      "response_en": "No problem at all. Roughly when are you thinking of it?",
+      "follow_up": "May we contact you around then?",
+      "handoff_when": "Caller asks for it",
+      "basis": "AI-drafted; sales manager to approve"
+    },
+    {
+      "objection_id": "ready_move",
+      "says": "I want ready-to-move.",
+      "likely_concern": "Cannot wait, rent overlap",
+      "clarify": "Deadline to move in",
+      "response_en": "Let me have sales confirm which homes are actually available ready today, so I do not mislead you.",
+      "follow_up": "By when do you need to shift?",
+      "handoff_when": "Always: availability of completed stock is unknown",
+      "basis": "AI-drafted; sales manager to approve"
+    },
+    {
+      "objection_id": "more_time",
+      "says": "I need more time.",
+      "likely_concern": "Unresolved doubt",
+      "clarify": "What is still unclear",
+      "response_en": "Sure. Is there any one point you would like clarified first?",
+      "follow_up": "When would be a good time to check back?",
+      "handoff_when": "Doubt is legal or financial",
+      "basis": "AI-drafted; sales manager to approve"
+    },
+    {
+      "objection_id": "visit_first",
+      "says": "I want to visit first.",
+      "likely_concern": "Trust and feel",
+      "clarify": "Project and date",
+      "response_en": "Very sensible. Which project would you like to see?",
+      "follow_up": "Which day suits you?",
+      "handoff_when": "Slot system unavailable",
+      "basis": "AI-drafted; sales manager to approve"
+    },
+    {
+      "objection_id": "negotiate",
+      "says": "I want to negotiate.",
+      "likely_concern": "Value",
+      "clarify": "Do not negotiate",
+      "response_en": "Pricing terms are handled by our sales executive. I can arrange that conversation.",
+      "follow_up": "What is a good time to call?",
+      "handoff_when": "Immediately",
+      "basis": "AI-drafted; sales manager to approve"
+    },
+    {
+      "objection_id": "delay_fear",
+      "says": "Will it be delayed?",
+      "likely_concern": "Construction risk",
+      "clarify": "Which project",
+      "response_en": "I cannot promise dates. Our sales team can share the MahaRERA registered date, which you can verify on their website.",
+      "follow_up": "Which project are you asking about?",
+      "handoff_when": "Always",
+      "basis": "AI-drafted; sales manager to approve"
+    }
+  ]
+}

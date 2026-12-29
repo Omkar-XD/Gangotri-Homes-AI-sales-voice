@@ -1,0 +1,13 @@
+﻿{
+    "notes":  "Internal QA booking test",
+    "idempotency_key":  "gangotree-qa-navra­hul-20270105-1000",
+    "consent_followup":  true,
+    "sales_rep_id":  1,
+    "project_id":  "GH-NAVRAHUL",
+    "customer_confirmed_slot":  true,
+    "date":  "2027-01-05",
+    "customer_name":  "Gangotree QA Test",
+    "call_reference":  "GANGOTREE-QA-001",
+    "phone":  "9876543210",
+    "start_time":  "10:00"
+}
