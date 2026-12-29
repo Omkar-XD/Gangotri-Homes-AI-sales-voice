@@ -10,3 +10,31 @@ coverage/
 tmp/
 CLAUDE.md
 Context.md
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+.env.example
+
+# Logs
+logs/
+*.log
+
+# Build output
+.next/
+out/
+coverage/
+
+# Temporary files
+tmp/
+
+# Project-specific local files
+CLAUDE.md
+Context.md
+Information/
+docs/
+tests/
+mysql.txt
